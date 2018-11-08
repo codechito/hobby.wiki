@@ -1,1 +1,3 @@
 Welcome to the hobby wiki!
+
+image::https://www.cicis.com/media/1155/pizza_trad_meateater.png[Hello]
